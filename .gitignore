@@ -1,0 +1,17 @@
+.game-data/
+tournament.json*
+party-decks.json*
+party-sources.txt
+*.bak
+*.zip
+node_modules/
+.wrangler/
+.pnpm-store/
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store

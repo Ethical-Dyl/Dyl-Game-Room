@@ -1,0 +1,14 @@
+{
+  "name": "the-gift-games",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A local Christmas tournament for a family and their phones.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

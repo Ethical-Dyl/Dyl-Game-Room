@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#110d27">
+<title>Reality Shift · The Game Room</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/reality.css">
+<script defer src="/qr-grid.js"></script>
+<script defer src="/ui.js"></script>
+<script defer src="/reality-fx.js"></script>
+<script defer src="/reality.js"></script>
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+<canvas id="atmosphere" aria-hidden="true"></canvas>
+<nav aria-label="Game navigation"></nav>
+<main id="main" tabindex="-1"></main>
+<dialog aria-labelledby="instructions">
+  <h2 id="instructions">How to play</h2>
+  <p class="look">Drag across the doors to look around. Release to face them again.</p>
+  <p>Pick the Sun or Moon before time runs out. On a keyboard, use the left or right arrow. Your first choice locks in. Miss the clock and the game picks for you.</p>
+  <p>Each door has its own <strong>10% chance of collapsing</strong>. Everyone behind it goes out together. If nobody survives, the same players retry that level.</p>
+  <p>After ten levels, the clock speeds up. The odds stay the same. The last player standing wins, even if it happens early.</p>
+  <p>One world features a frightening face. Sound is optional.</p>
+  <form method="dialog"><button class="btn primary">Got it</button></form>
+</dialog>
+<div id="connection" role="status"></div>
+<div id="notice" role="alert"></div>
+</body>
+</html>

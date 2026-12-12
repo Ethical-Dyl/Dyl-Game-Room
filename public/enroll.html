@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#143d32"><title>The Gift Games · Your player card</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/enroll.css">
+<script defer src="/ui.js"></script><script defer src="/face-crop.js"></script><script defer src="/enroll.js"></script>
+</head><body class="enrollment"><a class="skip-link" href="#card-form">Skip to player setup</a>
+<header id="top"><div class="nav-inner"><a class="brand" href="/">The Gift Games</a><span>Family game night</span></div></header>
+<main id="enroll">
+  <aside class="pass-preview" aria-label="Your player card preview">
+    <div class="pass-face" aria-hidden="true"><span id="initials">✦</span><canvas id="crop-face" width="160" height="160" hidden></canvas></div>
+    <div class="pass-caption"><span>Player card</span><strong id="card-name">Your name</strong></div>
+  </aside>
+  <section class="pass-panel">
+    <ol class="pass-steps" aria-label="Player setup"><li aria-current="step">Name</li><li>Picture</li></ol>
+    <form id="card-form">
+      <section class="pass-step" id="name-step"><h1 tabindex="-1">What’s your name?</h1>
+        <p>Your family will see this name on the TV. This browser remembers your player card.</p>
+        <label for="player-name">Display name</label><input id="player-name" name="name" autocomplete="nickname" maxlength="24" required placeholder="First name or nickname">
+      </section>
+      <section class="pass-step" id="picture-step" hidden><h1 tabindex="-1">Put a face to your name.</h1>
+        <p>Use a photo for your character on the TV, or keep your initials.</p>
+        <div id="crop-inputs"></div>
+        <button type="button" class="text-btn" id="use-initials" hidden>Use initials instead</button>
+      </section>
+      <p id="room-note" role="status"></p><p id="card-error" role="alert"></p>
+      <div class="pass-actions"><button class="btn secondary" type="button" id="back" hidden>Back</button><button class="btn primary" id="continue" disabled>Continue</button></div>
+    </form>
+    <button id="switch-entry" type="button" class="text-btn" hidden>Just submitting trivia?</button>
+  </section>
+</main></body></html>

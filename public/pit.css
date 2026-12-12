@@ -1,0 +1,144 @@
+.pit { --display:"Avenir Next",ui-rounded,system-ui,sans-serif; --ink:#122946; --muted:#426074; --accent:#bb133f; --race-gold:#ffda6a; color:var(--ink); background:#122946; background-image:radial-gradient(ellipse at 50% -15%,#226776,transparent 75%) }
+.pit #top { background:#0c2037; color:white; border-bottom:1px solid #ffffff25 }
+.pit .brand,.pit h1,.pit h2 { font-style:italic; font-weight:900; letter-spacing:-.045em }
+.pit .brand-icon { background:#e91e49; color:white; transform:skew(-9deg); border-radius:9px }
+.pit .btn.nav-link { color:white; border-color:#ffffff47; min-height:44px }
+.pit #engine { background:#0d1d35; position:relative; width:44px; padding:0; justify-content:center }
+.pit #engine .icon { display:block }
+.pit #engine[aria-pressed=false]::before { content:""; width:22px; height:2px; position:absolute; background:#ff797d; transform:rotate(-45deg) }
+.pit #engine[aria-pressed=true] { background:#ffdb81; color:#102545 }
+.pit .nav-inner { min-height:54px; width:min(96%,1440px); gap:5px }
+.pit main { width:min(1080px,94%); margin:auto; padding:clamp(12px,2.5vw,30px) 0; min-height:70vh }
+.pit main h1 { font-size:clamp(2.1rem,5.2vw,4.3rem); margin:0 0 .14em }
+.pit main h2 { font-size:clamp(1.25rem,2.6vw,2rem); margin-bottom:6px }
+.pit footer,.pit footer a,.pit .text-btn { color:#c4e2fc }
+.pit .panel { background:#fffcf3; box-shadow:0 7px #09192e,0 14px 42px #00172673; border-radius:22px; overflow:hidden }
+.pit .pad { padding:clamp(15px,3vw,32px) }
+.pit .panel:not(.pad) { padding:0; border:0 }
+.pit .garage-hero { display:grid; grid-template-columns:1fr 1.42fr; background:#bb133f; color:white; align-items:stretch; position:relative }
+.pit .garage-hero::after { content:""; position:absolute; bottom:0; width:100%; height:10px; background:repeating-linear-gradient(-52deg,#fff6de 0 13px,#ed1c45 13px 26px) }
+.pit .garage-hero img { width:100%; height:clamp(225px,31vw,370px); object-fit:cover; clip-path:polygon(11% 0,100% 0,100% 100%,0 100%) }
+.pit .garage-hero .pad { align-self:center; padding-right:0 }
+.pit .garage-hero h1 { font-size:clamp(2.8rem,7.2vw,6.1rem); text-shadow:0 .055em #841437 }
+.pit .garage-hero p { color:white; max-width:32ch; font-weight:600 }
+.pit .eyebrow { font-size:.8rem; letter-spacing:.11em; text-transform:uppercase; font-weight:900; color:#ffe090 }
+.pit.phase-done .eyebrow { display:block; color:#a42242; margin-bottom:10px }
+.pit.phase-done .panel { overflow-wrap:anywhere; border-top:10px solid #ce1341 }
+.pit .lobby-body { display:grid; grid-template-columns:1.2fr 1fr; gap:clamp(15px,3vw,36px) }
+.pit .garage-form { display:grid; gap:7px; max-width:420px; margin:8px 0 }
+.pit .garage-form label { font-weight:700 }
+.pit .garage-form .btn.primary { background:var(--accent); color:white }
+.pit .garage-form select { width:100%; min-height:44px; border:1px solid #aaad94; border-radius:9px; background:#fffdf4; color:var(--ink); padding:8px 11px; font:inherit }
+.pit .names { list-style:none; margin:8px 0; padding:0; display:flex; flex-wrap:wrap; gap:5px }
+.pit .names li { border-radius:16px; padding:3px 9px; background:#def3f3; font-size:.87rem }
+.pit .qr { display:flex; align-items:center; gap:12px; overflow-wrap:anywhere }
+.pit .qr img { width:clamp(96px,13vw,164px); height:auto }
+.pit main.driver { display:grid; grid-template-columns:100%; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none }
+.pit.phase-race main { padding-block:9px; width:min(98%,1500px); color:white }
+.pit main .race-title { display:flex; align-items:center; justify-content:space-between; gap:6px; margin:0 0 8px; font-size:clamp(1.1rem,2.35vw,2rem) }
+.pit .race-title span { text-transform:uppercase; color:#ffdf83; font-size:.72em; letter-spacing:.045em }
+.pit .cabinet { border-radius:18px; background:#a2daf9; overflow:hidden; align-self:stretch; box-shadow:0 4px 0 #05172d; position:relative }
+.driver .cabinet { grid-area:2/1 }
+.pit .glass,.pit #windshield { width:100%; height:100%; display:block }
+.pit #windshield { background:#b8e3ff url('/art/peppermint-sky.jpg') 50% top / 135% 35% no-repeat }
+.driver .glass { height:clamp(250px,min(120vw,calc(100svh - 256px)),820px) }
+.pit .glass::after { content:""; position:absolute; inset:0; box-shadow:inset 0 -58px 36px -27px #11133196,inset 0 0 0 2px #ffffff44; pointer-events:none; border-radius:inherit }
+.pit .hud,.pit .dashboard { position:absolute; inset:clamp(8px,1.3vw,18px) clamp(8px,1.4vw,20px) auto; display:flex; align-items:center; gap:6px; pointer-events:none; color:white; font-weight:850; font-variant-numeric:tabular-nums; font-size:clamp(.83rem,1.65vw,1.5rem); z-index:1 }
+.pit .hud>*,.pit .signal { background:#0b1a37e6; padding:.28em .64em; border-radius:8px; box-shadow:0 3px #0003 }
+.pit .hud #position { background:#cc153b; font-style:italic }
+.pit .time,.pit .speed { margin-left:auto }
+.pit .dashboard { top:auto; bottom:10px; font-style:italic; text-shadow:0 2px 4px #081329,0 0 8px #081329 }
+.pit .speed { font-size:1.45em; color:#ffe682; white-space:nowrap }
+.pit #track-map { grid-area:2/1; align-self:end; justify-self:start; z-index:1; margin:0 0 48px 10px; width:clamp(77px,17vw,160px); height:clamp(66px,15vw,125px); border-radius:15%; pointer-events:none }
+.pit .signal { position:absolute; left:50%; top:16%; transform:translateX(-50%); text-align:center; font-size:clamp(.9rem,2vw,1.55rem); font-weight:900; color:#fff07a; font-style:italic; max-width:96%; width:max-content }
+.pit .signal:empty { display:none }
+.pit .drift-meter {
+  position:absolute; left:50%; top:calc(16% + 2.35em); transform:translateX(-50%) skew(-12deg);
+  width:min(43%,240px); height:12px; background:#08162b; border:2px solid #fff9ea;
+  border-radius:4px; font-size:clamp(.9rem,2vw,1.55rem); box-shadow:0 0 12px var(--spark)
+}
+.pit .drift-meter i { display:block; height:100%; background:var(--spark); transform-origin:left; transform:scaleX(var(--charge)) }
+.pit .lamps { position:absolute; left:50%; top:28%; transform:translateX(-50%); display:flex; gap:8px; padding:9px; background:#151c3b; border:2px solid #ffd879; border-radius:28px }
+.pit .lamps[hidden] { display:none }
+.pit .lamps i { width:clamp(18px,4vw,27px); aspect-ratio:1; border-radius:50%; background:#465078; border:1px solid #182d26 }
+.pit .lamps i.on { background:#ff5759; box-shadow:0 0 14px #fa455d }
+.pit .lamps.go i { background:#93f19e; box-shadow:0 0 10px #a4ee88 }
+.pit .pads { display:grid; grid-template-columns:2fr 3fr; gap:clamp(6px,3vw,40px); margin:12px 0 6px; touch-action:none }
+.pit .steering,.pit .pedals { display:flex; gap:5px }
+.pit .drive { flex:1; min-width:0; padding:3px; overflow-wrap:anywhere; appearance:none; min-height:clamp(62px,9vh,90px); border:1px solid #ffffff4d; border-bottom:5px solid #06172f; border-radius:15px; font:850 clamp(.78rem,2vw,1.3rem)/1.1 var(--text); background:linear-gradient(#465b79,#233b5f); color:white; touch-action:none }
+.pit .steering .drive { background:linear-gradient(#f4fcff,#a5d6f7); color:#162842; border-color:#74a8cf }
+.pit [data-key=drift] { background:linear-gradient(#fb4060,#bf0c40); border-bottom-color:#800830 }
+.pit .item:not(:disabled) { background:var(--race-gold); color:#231f35; flex:1.32 }
+.pit .drive.held,.pit .drive:active { transform:translateY(3px); border-bottom-width:1px; background:#28d7cf; color:#102033 }
+.pit .drive:disabled { opacity:.62 }
+.pit .driver-options { display:flex; align-items:baseline; justify-content:space-between; gap:6px; flex-wrap:wrap }
+.pit details { font-size:.91rem; max-width:52ch }
+.pit details p,.pit .broadcast>p { color:#e7f8ff }
+.pit summary { cursor:pointer; color:#e7f8ff; font-weight:700; padding:7px 0 }
+.pit .text-btn { border:0; background:transparent; text-decoration:underline; font:inherit; font-size:.86rem; padding:9px 3px; min-height:42px; justify-self:start }
+.pit .feed { display:grid; grid-template-columns:minmax(0,1.52fr) minmax(440px,1fr); gap:12px }
+.pit .feed .glass { position:absolute; inset:0 }
+.pit .race-wall { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; min-height:clamp(430px,calc(100svh - 126px),830px) }
+.pit .race-wall:has(.grid-card:nth-last-child(2):first-child) { grid-template-columns:1fr }
+.pit .grid-card { display:grid; align-content:center; padding:clamp(7px,1vw,14px); background:#1b354f; border:1px solid #7490b6; border-radius:13px; min-width:0 }
+.pit .grid-card.on-air { border:2px solid var(--race-gold) }
+.pit .grid-card h2 { font-size:clamp(1.1rem,1.8vw,1.65rem); margin:0 0 5px }
+.pit .grid-body { display:grid; grid-template-columns:minmax(0,.86fr) minmax(0,1.5fr); align-items:center; gap:7px }
+.pit .minimap { width:100%; height:clamp(85px,14vh,166px); border-radius:9px; display:block }
+.pit .leaders { background:#0c2037; color:#fff3d8 }
+.pit .leaders ol,.pit .grid-list { list-style:none; margin:0; padding:0; font-size:clamp(.75rem,1.03vw,1.08rem) }
+.pit .leaders li,.pit .grid-list li { display:flex; align-items:center; gap:5px; padding:2px 0 }
+.pit .grid-card b { flex:1; overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+.pit .leaders small,.pit .leaders p { color:#f7dc9b; font-size:.88em }
+.pit .grid-list .human-driver { border-radius:5px; background:#ffe4a0; color:#193831 }
+.pit .car-no { flex:none; display:inline-grid; place-items:center; border-radius:50%; width:1.4em; height:1.4em; color:#081934; background:var(--paint); font-weight:800 }
+.pit .finish-board { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:10px }
+.pit table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:.92rem }
+.pit th,.pit td { text-align:left; padding:5px 4px; border-bottom:1px solid #dbd6c5; overflow-wrap:anywhere }
+.pit td,.pit thead th { white-space:nowrap }
+.pit tbody small { font-weight:550; color:#416478; margin-left:5px }
+.pit .finish-board { margin:12px 0 }
+.pit .race-wall:has(.grid-card:nth-last-child(2):first-child) ol { font-size:clamp(1rem,1.55vw,1.5rem) }
+.pit tr.mine { background:#ffebbf }
+@media(max-width:920px) {
+  .pit .feed { grid-template-columns:100% }
+  .pit .feed .cabinet { width:100%; aspect-ratio:16/9; align-self:start }
+  .pit .race-wall { min-height:0 }
+}
+@media(max-width:650px) {
+  .pit .garage-hero,.pit .lobby-body,.pit .race-wall { grid-template-columns:1fr }
+  .pit .garage-hero img { height:170px; clip-path:none; grid-row:1 }
+  .pit .garage-hero .pad { padding:12px 16px 22px }
+  .pit .garage-hero p { font-size:.9rem }
+  .pit .brand { font-size:1.14rem; gap:5px }
+  .pit .nav-inner nav { gap:5px }
+  .pit .btn.nav-link { padding:4px 9px; font-size:.77rem }
+  .pit .driver .cabinet { border-radius:10px }
+  .pit .driver { width:96% }
+  .pit .hud { gap:4px }
+  .pit table { font-size:.84rem }
+  .pit tbody small { display:block; margin:0 }
+}
+@media(max-width:385px) { .pit .brand-icon { display:none } }
+@media(max-width:355px) {
+  .pit .nav-inner { flex-wrap:nowrap }
+  .pit .nav-inner nav { gap:3px }
+  .pit .btn.nav-link { padding:4px 6px; font-size:.71rem }
+  .pit .brand { font-size:1rem }
+}
+@media(max-height:510px) and (orientation:landscape) {
+  .pit.phase-race:has(.driver) #top,.pit main.driver .race-title { display:none }
+  .pit main.driver { width:100%; padding:0 }
+  .driver .glass { height:100svh }
+  .pit .driver .cabinet,.pit .driver .pads,.pit #track-map { grid-area:1/1 }
+  .pit .driver .pads { align-self:end; z-index:2; display:flex; justify-content:space-between; margin:0 max(env(safe-area-inset-right),10px) max(env(safe-area-inset-bottom),10px) max(env(safe-area-inset-left),10px); pointer-events:none }
+  .pit .drive { width:clamp(52px,8.5vw,94px); min-height:54px; opacity:.92; pointer-events:auto }
+  .pit .hud,.pit .dashboard { left:max(10px,env(safe-area-inset-left)); right:max(10px,env(safe-area-inset-right)) }
+  .pit .drive.item { flex:1 }
+  .pit #track-map { margin-bottom:106px; width:86px; height:72px }
+  .pit .driver .dashboard { bottom:74px; font-size:.79rem }
+  .pit .signal { top:19% }
+  .pit .drift-meter { top:calc(19% + 2.35em) }
+  .pit .lamps { top:34% }
+}
+@media(prefers-reduced-motion:reduce) { .pit * { scroll-behavior:auto!important; transition:none!important } }

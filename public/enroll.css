@@ -1,0 +1,46 @@
+.enrollment { --ink:#193c31; background:#f7f3e8 }
+.enrollment #top { color:#fff6dd; background:#193e31 }
+.enrollment .nav-inner > span,.pass-caption > span { font-size:.76rem; font-weight:750; letter-spacing:.08em; text-transform:uppercase }
+.enrollment main { display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); align-items:start; gap:clamp(20px,4vw,52px); max-width:960px; min-height:0; padding-block:clamp(24px,5vw,64px) }
+.enrollment [hidden] { display:none!important }
+.pass-preview {
+  position:sticky; top:20px; display:grid; place-content:center; justify-items:center; gap:16px; min-height:300px; padding:24px;
+  overflow:hidden; border:1px solid #5f6848; border-radius:24px; color:#fff6db; text-align:center;
+  background:linear-gradient(0deg,#123a2de8,#10392d6b),url('/art/winter-stage.jpg') center/cover;
+}
+.pass-face { position:relative; display:grid; place-items:center; flex:none; width:clamp(80px,12vw,126px); aspect-ratio:1; overflow:hidden; border:3px solid #f4ce83; border-radius:50%; background:#f6dab0; color:#304b36; box-shadow:0 0 0 5px #e5c68b22; font:700 clamp(1.8rem,4.5vw,3.5rem) var(--display) }
+.pass-face canvas { position:absolute; inset:0; width:100%; height:100% }
+.pass-caption { min-width:0 }
+.pass-caption > span { display:block; color:#f2d18d }
+.pass-caption strong { display:block; margin-top:3px; overflow-wrap:anywhere; font:700 clamp(1.55rem,3vw,2.6rem)/1.1 var(--display) }
+.pass-panel { min-width:0; border:1px solid #ded9c6; background:#fffdf5; border-radius:22px; padding:clamp(18px,3.2vw,36px); box-shadow:0 3px 0 #183b2d0c }
+.pass-steps { display:flex; list-style:none; padding:0; margin:0 0 24px; gap:8px }
+.pass-steps li { flex:1; padding-top:7px; border-top:3px solid #dddcca; color:#667066; font-size:.81rem; font-weight:700 }
+.pass-steps [aria-current] { border-color:#31745a; color:#234c38 }
+.pass-steps .complete { border-color:#9cb8a5 }
+.pass-step h1 { margin:0; font-size:clamp(1.9rem,4vw,3rem); text-align:left }
+.pass-step h1:focus { outline:0 }
+.pass-step > p { margin:8px 0 20px }
+.pass-panel input:not([type="checkbox"]),.pass-panel textarea { max-width:100% }
+.pass-panel input[type="file"] { width:100%; padding:8px; min-height:44px }
+.pass-panel #face-adjust { margin:10px 0; padding:8px 13px; border:1px solid #d6d5c3; border-radius:12px }
+.pass-panel #face-adjust:disabled { display:none }
+.pass-panel #face-adjust label { display:grid; grid-template-columns:6rem 1fr; align-items:center; font-size:.9rem }
+.pass-panel input[type="range"] { width:100%; min-height:36px; margin:0; padding:0; accent-color:#295b45 }
+.pass-panel #crop-status,.pass-panel #room-note { color:#506354; font-size:.9rem }
+#card-error:not(:empty),#room-note:not(:empty) { margin:12px 0 }
+#card-error { color:#963b34; font-weight:650 }
+.pass-actions { display:flex; gap:10px; margin-top:20px }
+.pass-actions .primary { flex:1 }
+#switch-entry { display:inline-flex; align-items:center; min-height:44px; margin-top:6px }
+@media(max-width:660px) {
+  .enrollment main { grid-template-columns:minmax(0,1fr); gap:12px; padding-block:14px }
+  .pass-preview { position:static; display:flex; align-items:center; gap:16px; min-height:0; padding:16px 20px; text-align:left; border-radius:17px }
+  .pass-face { width:65px }
+  .pass-panel { border-radius:17px }
+  .pass-steps { margin-bottom:18px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .pass-step:not([hidden]) { animation:enter-card .22s ease-out }
+  @keyframes enter-card { from { opacity:.72; transform:translateY(5px) } }
+}

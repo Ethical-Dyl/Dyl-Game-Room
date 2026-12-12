@@ -1,0 +1,161 @@
+.studio { --dark:#1c3832; background:#f7f0e5 }
+.studio.theme-sketch-spot {
+  --dark:#093939; --ink:#153839; --paper:#fffaf0; --accent:#ba2c43; --tint:#f9e3c2; --muted:#446263;
+  background:#004446; background-image:url('/art/sketch-desk.jpg'); background-size:cover; background-position:center top; background-attachment:fixed;
+}
+.studio #venue { max-width:1000px }
+.studio:not(.view-tv) #venue { margin-inline:auto }
+.studio.view-tv #venue { max-width:1640px }
+.studio #main { min-width:0 }
+.studio-panel { background:var(--paper); border:1px solid #d7cbbb; border-radius:22px; overflow:hidden; box-shadow:0 4px 0 #e0d3c0 }
+.studio-content { padding:clamp(16px,3.4vw,36px) }
+.studio h1 { font-size:clamp(2rem,5vw,4.8rem) }
+.studio h2 { margin:0 0 .35em; font-size:clamp(1.45rem,3.5vw,2.5rem) }
+.studio .stage-title+p { margin-top:8px }
+.studio .stagebar { display:flex; justify-content:space-between; align-items:center; gap:10px; color:var(--accent); font-weight:750; margin-bottom:12px }
+.studio .stage-title { font-size:clamp(1.7rem,3.8vw,3.15rem); max-width:25ch }
+.studio .join-form { display:grid; gap:9px; max-width:35em; margin-top:14px }
+.studio input[type=text] { border:1px solid #a89b8c; border-radius:10px; padding:12px; width:100%; background:#fffdf6; color:var(--ink); font-size:1rem }
+.studio .join-form label { font-weight:700 }
+.studio .lobby-actions,.studio .studio-tools,.studio .drawing-tools { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:12px }
+.studio .studio-tools { justify-content:space-between; color:var(--muted); font-size:.9rem; padding-inline:3px }
+.studio .studio-tools button { min-height:44px; padding:4px 8px; border:0; background:transparent; text-decoration:underline; color:var(--accent) }
+.studio .players { display:flex; flex-wrap:wrap; gap:6px; padding:0; list-style:none; margin:12px 0 0 }
+.studio .players li { display:flex; align-items:center; gap:5px; background:var(--tint); border-radius:20px; font-size:.88rem; padding:4px 10px }
+.studio .scoring-note { margin-top:14px; border-top:1px solid var(--line); padding-top:12px; font-size:.9rem }
+.studio .join-tv { display:flex; align-items:center; gap:16px; overflow-wrap:anywhere }
+.studio .join-tv img { width:clamp(85px,16vw,142px); background:#fff; border-radius:10px }
+.studio .btn:disabled { opacity:.55 }
+.studio .progress-line { color:var(--muted); margin:12px 0 0; font-variant-numeric:tabular-nums }
+.studio .waiting { padding:14px; margin-top:14px; background:var(--tint); border-radius:12px; color:var(--ink) }
+.studio .leader-table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; margin-top:12px }
+.studio .leader-table th,.studio .leader-table td { padding:7px 5px; border-bottom:1px solid var(--line); text-align:left; overflow-wrap:anywhere }
+.studio .leader-table .mine { background:var(--tint) }
+.studio .gallery-page { color:var(--accent); margin-top:10px; font-weight:700; font-size:.9rem }
+.studio .final-boards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+.studio.view-tv .final-boards th,.studio.view-tv .final-boards td { font-size:clamp(.8rem,1.15vw,1.15rem); padding:6px 3px }
+.studio .qr-address { font-size:clamp(.85rem,1.5vw,1.25rem) }
+.studio.view-tv .studio-content { padding:clamp(14px,2vw,30px) }
+.studio .stage-enter { animation:studio-enter .45s ease-out }
+@keyframes studio-enter { from { border-color:var(--accent) } to { border-color:#d7cbbb } }
+@media(max-width:460px) { .studio .studio-tools { font-size:.86rem } }
+@media(max-width:760px) { .studio .final-boards { grid-template-columns:1fr } }
+
+/* Sketch & Spot */
+.theme-sketch-spot:not(.view-tv) #main { width:min(94%,790px); padding-block:clamp(10px,2vh,24px) }
+.theme-sketch-spot #top { background:#092e32df }
+.theme-sketch-spot .nav-inner { min-height:54px }
+.theme-sketch-spot .studio-panel { border:0; box-shadow:0 4px #efe2c6,0 10px 35px #00151e59 }
+.theme-sketch-spot .studio-content { padding:clamp(14px,2vw,28px) }
+.theme-sketch-spot .studio-tools,.theme-sketch-spot .studio-tools button,.theme-sketch-spot footer { color:#fff4d1; text-shadow:0 1px 3px #002b2a }
+.studio.theme-sketch-spot #tv-stats { background:#063b3d; border-color:#eab56273 }
+.theme-sketch-spot .rail-rows li { text-align:left }
+.theme-sketch-spot .rail-rows b { color:#ffda67 }
+.theme-sketch-spot .rail-heading h2 { font-size:clamp(1.35rem,2vw,2.1rem) }
+.theme-sketch-spot .stage-heading { padding:10px 12px; background:linear-gradient(#05212bdb,transparent) }
+.theme-sketch-spot .stage-heading h2 { font-size:clamp(1rem,1.3vw,1.5rem); margin:0 }
+.theme-sketch-spot.phase-lobby .puppet { font-size:clamp(10px,1.5vh,17px) }
+.theme-sketch-spot.phase-lobby { background-image:radial-gradient(ellipse at 50% 0,#126261,#073638) }
+.sketch-cover { background:#005251 url('/art/sketch-desk.jpg') center 34%/cover; padding:clamp(24px,6vh,65px) 17% clamp(26px,6vh,70px) 22%; text-align:center; color:var(--paper); text-shadow:0 3px 4px #062e2d }
+.sketch-cover h1 { font-size:clamp(2.4rem,6vw,5rem); transform:rotate(-2deg); line-height:.95; margin:.16em 0 .27em }
+.sketch-cover span { font-size:.78rem; text-transform:uppercase; letter-spacing:.14em; font-weight:800 }
+.sketch-cover em,.sketch-cover span { color:#ffda67 }
+.sketch-cover p { margin:auto; font-weight:600; color:white; font-size:clamp(.95rem,1.6vw,1.2rem); text-wrap:balance }
+.theme-sketch-spot .stagebar { font-size:clamp(.8rem,1.24vw,1.2rem); color:#146566 }
+.theme-sketch-spot .stagebar>span:first-child { font:italic bold 1.38em var(--display); letter-spacing:-.05em }
+.theme-sketch-spot .stagebar b { font-size:.91em }
+.theme-sketch-spot .clock { color:#fff; background:var(--accent); font-variant-numeric:tabular-nums; padding:5px 10px; border-radius:18px; font-size:1em }
+.theme-sketch-spot .brief { text-align:center; margin-inline:auto }
+.theme-sketch-spot .brief .kicker { color:var(--accent); margin-bottom:5px; font-size:.73rem; letter-spacing:.15em }
+.theme-sketch-spot .brief h1 { font-size:clamp(1.48rem,2.65vw,2.56rem); max-width:34ch; margin:auto; letter-spacing:-.036em }
+.theme-sketch-spot .brief+p,.theme-sketch-spot #progress { margin:9px auto 0; text-align:center; font-size:.94em }
+.theme-sketch-spot .btn.primary { border-radius:12px; box-shadow:0 3px #831e2d; font-weight:750 }
+.theme-sketch-spot .players:empty,.theme-sketch-spot #progress:empty { display:none }
+.theme-sketch-spot .art-wait { margin:18px auto 0; text-align:center }
+.theme-sketch-spot .sample-art { width:min(100%,80vh); aspect-ratio:3; margin:auto; border-radius:14px; background:#9f382b url('/art/party-studio.jpg') center top/auto 200% no-repeat }
+.theme-sketch-spot .waiting { margin:10px auto 0; max-width:52ch; font-weight:650; background:transparent; padding:4px }
+.theme-sketch-spot .sketch-pad { max-width:clamp(370px,calc(150svh - 666px),670px); margin:auto }
+.studio .art-paper { margin:16px auto 0; background:#fffaf0; border:1px solid #ae9976; outline:5px solid #ecc782; border-radius:7px; box-shadow:0 4px 0 5px #b38650,0 9px 16px #53340744; position:relative }
+.studio canvas { display:block; width:100%; height:auto; aspect-ratio:3/2; touch-action:none; cursor:crosshair; border-radius:inherit; -webkit-touch-callout:none }
+.studio .drawing-tools { justify-content:space-between; margin:46px 0 10px; gap:7px 4px }
+.studio .drawing-tools button { border:0; color:var(--ink); display:grid; place-items:center; min-height:42px; border-radius:12px; background:transparent; padding:0; font-size:.91rem; font-weight:700 }
+.studio .pencils { display:grid; grid-template-columns:repeat(8,1fr); width:100%; padding:1px 4px; background:#f3e8d1; border-radius:14px }
+.studio .pencil::before,.studio .brushes button::before { content:""; aspect-ratio:1; border-radius:50%; width:var(--nib,26px); background:var(--pencil,var(--ink)); box-shadow:inset 0 -2px #0002 }
+.studio .pencil[aria-pressed=true]::before { outline:2px solid var(--pencil); outline-offset:3px }
+.studio .pencil.eraser::before { display:none }
+.studio .brushes,.studio .history { display:flex; align-items:center; gap:2px; justify-content:space-between }
+.studio .brushes button { width:clamp(35px,10vw,48px) }
+.studio .brushes [aria-pressed=true],.studio .eraser[aria-pressed=true] { background:#bce6d8; box-shadow:inset 0 0 0 2px #067266 }
+.studio .history button { min-width:4.6em; display:flex; gap:4px; align-items:center; justify-content:center }
+.studio #redo svg { transform:scaleX(-1) }
+.studio .history button:disabled { opacity:.5 }
+.studio #nib { pointer-events:none; position:absolute; transform:translate(-50%,-50%); aspect-ratio:1; background:var(--ink-color); box-shadow:0 0 0 1px #fffcf3,0 0 0 2px #153839a6; border-radius:50% }
+.studio .pencil-label { position:absolute; top:calc(100% + 15px); width:100%; color:var(--muted); justify-content:space-between }
+.studio .pencil-label,.studio .pencil-label :is(b,label) { display:flex; gap:6px; align-items:center; font-size:.79rem }
+.studio #tool-name::before { content:""; width:10px; height:10px; background:var(--ink-color); border:1px solid #0002; border-radius:50% }
+.studio .pencil-label progress { width:48px; height:8px; accent-color:#0b8575 }
+.studio .pencil-label progress::-webkit-progress-bar { background:#ddd5c3; border-radius:5px }
+.studio .pencil-label progress::-webkit-progress-value { background:#0b8575; border-radius:5px }
+.studio #hang { width:100%; font-size:1.02rem; min-height:48px }
+.studio .drawing-tools button,.studio button.card { transition:background .15s,transform .15s }
+.studio button.pencil[aria-pressed=true] { transform:translateY(-3px) }
+.studio .pencil[aria-pressed=true]:not(.eraser)::after { content:""; position:absolute; width:9px; height:5px; border:solid white; border-width:0 0 2px 2px; transform:rotate(-45deg) }
+.studio .pencil { position:relative }
+.studio .clock.urgent { background:#9f0d28; box-shadow:0 0 0 4px #e42b4d33 }
+.theme-sketch-spot:is(.phase-vote,.phase-reveal) .studio-panel { background:#023e40e8; color:white; box-shadow:0 10px 36px #001b1b50; border:1px solid #f5deb044 }
+.theme-sketch-spot:is(.phase-vote,.phase-reveal) :is(.stagebar,.brief .kicker,.gallery-page) { color:#ffdb7b }
+.theme-sketch-spot:is(.phase-vote,.phase-reveal) .studio-panel p { color:#fff6d8 }
+.theme-sketch-spot .gallery-page { text-align:center }
+.studio .wall { display:grid; grid-template-columns:repeat(var(--columns),minmax(0,1fr)); gap:20px 12px; max-width:calc(var(--columns)*360px); margin:26px auto 12px }
+.studio .card { --tilt:-1.5deg; --tape:#fa9295; position:relative; display:flex; flex-direction:column; gap:5px; align-items:stretch; border:none; padding:7px; border-radius:5px; background:#fffdf5; color:var(--ink); box-shadow:0 4px 0 #b4bca1,0 8px 11px #001a1e52; text-align:center; font:inherit; min-width:0; transform:rotate(var(--tilt)); transform-origin:top center; animation:hang-card .35s ease-out calc(var(--i)*28ms) }
+.studio .card:nth-child(even) { --tilt:1.5deg; --tape:#9de3d1 }
+.studio .card:nth-child(3n) { --tilt:-.6deg; --tape:#f7c568 }
+.studio .card::before { content:""; width:31%; height:15px; position:absolute; left:34%; top:-8px; background:repeating-linear-gradient(45deg,#fff3 0 2px,transparent 2px 6px),var(--tape); transform:rotate(-4deg); opacity:.92 }
+.studio button.card:hover,.studio .card.chosen { outline:3px solid #68dcce }
+.studio .card.favorite { background:#ffdf87; box-shadow:0 4px #b77829,0 0 18px #ffca5147 }
+.studio .card.chosen small { background:#0b695e; color:white; align-self:center; padding:2px 8px; border-radius:10px; font-size:.72rem }
+.studio button.card:hover { transform:translateY(-3px) rotate(0) }
+.studio.phase-reveal [data-act=next] { display:flex; margin:18px auto 0; background:#ffda67; color:#153839; border:none; box-shadow:0 3px #a97629 }
+.studio .card img { width:100%; display:block; aspect-ratio:3/2; background:#fffaf0; border-bottom:1px solid #ece2cf }
+.studio .card span { line-height:1.2; padding:2px 0; font-size:clamp(.76rem,1vw,1rem); overflow-wrap:anywhere }
+.studio .card b { display:block; font-size:1.1em; margin-bottom:2px }
+.studio button.card span { color:var(--accent); font-weight:650 }
+.studio button.card b { color:var(--ink) }
+.studio #preview { animation:none; padding:15px; width:min(94%,620px); border:0; border-radius:18px; color:var(--ink); background:var(--paper); text-align:center }
+.studio #preview::backdrop { background:#001818c9 }
+.studio #preview img { width:100%; border:1px solid #dacfb9; border-radius:10px; display:block; margin:12px 0 }
+.studio #preview>div { display:flex; justify-content:space-between; gap:5px; align-items:center }
+.studio #preview h2 { margin:0 }
+.studio [data-browse] { border:1px solid #a9c9b9; border-radius:50%; width:44px; height:44px; color:#0c4742; background:#e0f1e9 }
+.studio [data-browse]:disabled { opacity:.35 }
+.studio #preview .clock { font-size:.85rem; padding:4px 7px }
+.studio.view-tv .wall.big { gap:17px 8px }
+.studio.view-tv .wall.big .card { padding:4px; gap:2px }
+@media(min-width:900px) {
+  .theme-sketch-spot.view-tv .players { display:none }
+  .theme-sketch-spot.view-tv .wall:has(.card:nth-child(4)):not(:has(.card:nth-child(7))) { width:min(100%,91vh) }
+  .theme-sketch-spot.view-tv .wall b,.theme-sketch-spot .rail-rows li span { white-space:nowrap; text-overflow:ellipsis; overflow:hidden }
+}
+@keyframes hang-card { from { transform:rotate(-7deg) translateY(-6px) } 60% { transform:rotate(2deg) } }
+@media(max-width:640px) {
+  .theme-sketch-spot .studio-panel { border-radius:15px }
+  .theme-sketch-spot .stagebar { gap:3px; font-size:.76rem }
+  .theme-sketch-spot .studio-content { padding:13px }
+  .theme-sketch-spot .brief+p,.theme-sketch-spot #progress { font-size:.85rem }
+  .studio .wall { gap:18px 10px; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .studio #preview .btn { padding-inline:12px }
+  .studio .history button { font-size:.82rem }
+  .studio .pencil::before { width:23px }
+  .sketch-cover { background-size:100% 100%; padding:28px 16% 32px 22% }
+}
+@media(max-width:360px) {
+  .theme-sketch-spot .brief h1 { font-size:1.25rem }
+  .studio.phase-reveal .wall { margin:18px 0 8px }
+  .studio.phase-reveal [data-act=next] { margin-top:12px }
+  .studio .brushes button { width:33px }
+  .studio .history button { min-width:4.25em }
+  .studio #preview .clock svg { display:none }
+  .studio #preview .btn { font-size:.84rem; padding-inline:10px }
+  .studio .stagebar>span:first-child { font-size:1.18em }
+}
+@media(prefers-reduced-motion:reduce) { .studio *, .studio *::before { animation:none!important; transition:none!important } }

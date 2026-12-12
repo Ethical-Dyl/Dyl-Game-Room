@@ -1,0 +1,14 @@
+{
+  "name": "dyl-game-room",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.cjs",
+    "dev": "pnpm run build && pnpm dlx wrangler@4.173.1 dev --local",
+    "check": "pnpm run build && node --test check.cjs",
+    "audit:demo": "pnpm run check && gitleaks dir --redact=100 dist"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

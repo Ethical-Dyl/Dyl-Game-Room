@@ -1,0 +1,11 @@
+name = "dyl-game-room"
+compatibility_date = "2026-03-01"
+workers_dev = true
+preview_urls = false
+send_metrics = false
+
+# Assets-only Worker. Keep this free of server scripts, routes and service bindings.
+[assets]
+directory = "./dist"
+html_handling = "drop-trailing-slash"
+not_found_handling = "none"
